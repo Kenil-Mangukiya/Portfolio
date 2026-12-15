@@ -49,7 +49,7 @@ const Navbar = () => {
           </div>
 
           <motion.a
-            href="#contact"
+            href="#booking"
             initial={{ opacity: 0, x: 16 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.45 }}
@@ -92,7 +92,7 @@ const Navbar = () => {
               </a>
             ))}
             <motion.a
-              href="#contact"
+              href="#booking"
               onClick={() => setIsMenuOpen(false)}
               whileHover={{ backgroundColor: '#06B6D4' }}
               whileTap={{ scale: 0.98 }}

@@ -44,7 +44,7 @@ const Hero = () => {
             transition={{ duration: 0.65, delay: 0.2, ease: 'easeOut' }}
             className="mx-auto mt-8 max-w-2xl text-balance text-xl leading-[1.5] text-[#94A3B8]"
           >
-            I build the system behind your growth: Meta ads that bring in leads, funnels and a GoHighLevel CRM that capture them, and AI follow-up that responds in seconds—so no lead goes cold.
+            I build the system behind your growth: Meta ads that bring in leads, funnels and a GoHighLevel CRM that capture them, and AI follow-up that responds in seconds, so no lead goes cold.
           </motion.p>
 
           <motion.div
@@ -54,7 +54,7 @@ const Hero = () => {
             className="mt-14 flex flex-col items-stretch justify-center gap-4 sm:flex-row sm:items-center"
           >
             <motion.a
-              href="#contact"
+              href="#booking"
               whileHover={{ y: -2, backgroundColor: '#06B6D4' }}
               whileTap={{ scale: 0.98 }}
               className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#22D3EE] px-7 py-3 text-base font-semibold text-[#04111A] shadow-[0_8px_30px_rgba(34,211,238,0.25)] transition-colors"

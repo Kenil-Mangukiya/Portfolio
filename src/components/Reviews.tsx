@@ -5,7 +5,9 @@ import { reviews } from '../data/reviews';
 import type { Review } from '../data/reviews';
 
 const visibleReviews = reviews.filter(
-  (review) => !import.meta.env.PROD || !review.isPlaceholder,
+  (review) =>
+    !(import.meta as ImportMeta & { env: { PROD: boolean } }).env.PROD ||
+    !review.isPlaceholder,
 );
 
 const getInitials = (name: string) =>
@@ -180,7 +182,7 @@ const Reviews = () => {
             id="reviews-heading"
             className="text-balance text-4xl font-bold text-[#F1F5F9] md:text-5xl"
           >
-            What Clients Say About Working With Me
+            What clients say about working with me
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-lg text-[#94A3B8]">
             Feedback from clients I've built lead systems for.

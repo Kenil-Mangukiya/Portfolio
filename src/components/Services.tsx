@@ -189,7 +189,7 @@ const Services = () => (
           </div>
         </div>
         <a
-          href="#contact"
+          href="#booking"
           className="inline-flex items-center gap-2 rounded-full border border-[rgba(34,211,238,0.5)] bg-transparent px-5 py-2.5 text-sm font-medium text-[#22D3EE] transition-colors duration-200 hover:bg-[rgba(34,211,238,0.1)]"
         >
           Discuss a custom build
@@ -205,7 +205,7 @@ const Services = () => (
           Not sure what you need? Book a free call and we'll map it out together.
         </p>
         <a
-          href="#contact"
+          href="#booking"
           className="mt-6 inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#22D3EE] px-7 py-3 text-base font-semibold text-[#04111A] shadow-[0_8px_30px_rgba(34,211,238,0.25)] transition-colors hover:bg-[#06B6D4]"
         >
           Book a Free Strategy Call
