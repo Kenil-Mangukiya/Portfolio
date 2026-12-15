@@ -13,6 +13,9 @@ const Footer = () => {
           <p className="">
             © 2025 Kenil Mangukiya — All Rights Reserved
           </p>
+          <p className="mt-2 text-xs text-[#64748B]">
+            All trademarks and logos belong to their respective owners. Use does not imply partnership or endorsement.
+          </p>
         </div>
       </div>
     </footer>

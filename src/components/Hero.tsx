@@ -1,144 +1,78 @@
-﻿import { motion } from "framer-motion";
-import { Download } from "lucide-react";
+import { motion } from 'framer-motion';
+import { ArrowDown, ArrowRight } from 'lucide-react';
 
 const Hero = () => {
-  const handleDownloadResume = () => {
-    window.open("/resume.pdf", "_blank");
-  };
-
   return (
     <section
       id="home"
-      className="
-        bg-gradient-to-b 
-        from-white to-[#f3f7ff] 
-        dark:from-[#0d1117] dark:to-[#111827]
-        py-16 md:py-20
-        transition-colors duration-300
-      "
+      className="relative isolate flex min-h-screen scroll-mt-[72px] items-center overflow-hidden bg-[#0A0E1A] pb-12 pt-[72px]"
     >
-      <div className="max-w-[1450px] mx-auto mt-10 px-4 md:px-8 h-full">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10"
+        style={{
+          backgroundImage:
+            'linear-gradient(rgba(31, 41, 55, 0.62) 1px, transparent 1px), linear-gradient(90deg, rgba(31, 41, 55, 0.62) 1px, transparent 1px)',
+          backgroundSize: '76px 76px',
+          maskImage: 'radial-gradient(ellipse at center, black 18%, transparent 82%)',
+          WebkitMaskImage: 'radial-gradient(ellipse at center, black 18%, transparent 82%)',
+        }}
+      />
 
-        {/* GRID */}
-        <div className="grid md:grid-cols-[65%_35%] gap-10 items-center">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-[43%] -z-10 h-[24rem] w-[min(48rem,90vw)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#22D3EE]/[0.12] blur-[120px] sm:h-[30rem]"
+      />
 
-          {/* LEFT CONTENT */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="space-y-6"
+      <div className="mx-auto w-full max-w-[1450px] translate-y-6 px-4 py-20 sm:px-8 sm:py-24 lg:px-12">
+        <div className="mx-auto max-w-6xl text-center">
+          <motion.h1
+            initial={{ opacity: 0, y: 22 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.08, ease: 'easeOut' }}
+            className="mx-auto max-w-6xl text-balance text-[clamp(2.5rem,5vw,5rem)] font-bold leading-[1.02] tracking-[-0.025em] text-[#F1F5F9]"
           >
-            {/* TAG */}
-            <span className="
-              px-4 py-2 rounded-full text-xs font-semibold border 
-              bg-blue-50 text-blue-700 border-blue-200
-              dark:bg-blue-900/30 dark:text-blue-300 dark:border-blue-800
-              transition-colors
-            ">
-              Full-Stack Developer | AI Automation | Voice Agents
+            <span className="block">Turn Ad Clicks Into</span>
+            <span className="mt-1 block bg-gradient-to-r from-[#22D3EE] to-[#38BDF8] bg-clip-text pb-[0.1em] font-extrabold text-transparent">
+              Booked Calls, On Autopilot.
             </span>
+          </motion.h1>
 
-            {/* NAME */}
-            <h1 className="
-              text-5xl md:text-6xl font-bold leading-tight
-              text-neutral-900 dark:text-white transition-colors
-            ">
-              Kenil Mangukiya
-            </h1>
-
-            {/* SUBTITLE */}
-            <p className="
-              text-lg md:text-xl font-medium max-w-[95%]
-              text-neutral-700 dark:text-neutral-300 transition-colors
-            ">
-              Full-Stack MERN Developer | AI Automation, Voice Agents & E-Commerce Solutions
-            </p>
-
-            {/* DESCRIPTION */}
-            <p className="
-              text-sm md:text-base leading-relaxed max-w-[95%]
-              text-neutral-600 dark:text-neutral-400 transition-colors
-            ">
-              I’m a Full-Stack MERN Developer with 1 year of real-world experience specializing in 
-              building intelligent, scalable, and automation-driven digital systems. My work spans 
-              AI-powered workflows, real-time communication platforms, and high-performance backend 
-              architectures designed to handle modern business demands. I focus heavily on writing 
-              clean, maintainable code and engineering systems that remain stable under scale. My goal 
-              is always to design architectures that enhance business efficiency, reduce manual effort, 
-              and ensure long-term reliability across diverse digital environments.
-              <br /><br />
-              Beyond development, I’m passionate about creating solutions that integrate AI,
-              automation, and cloud technologies to help businesses operate smarter and faster.
-              I enjoy solving complex engineering problems and delivering seamless user
-              experiences backed by strong engineering principles.
-            </p>
-
-            {/* BUTTON */}
-            <button
-              onClick={handleDownloadResume}
-              className="
-                flex items-center gap-2 px-6 py-3 
-                bg-blue-600 hover:bg-blue-700
-                text-white rounded-lg font-medium 
-                shadow-md transition-all
-              "
-            >
-              <Download size={20} />
-              Download Resume
-            </button>
-          </motion.div>
-
-          {/* RIGHT IMAGE SECTION */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.3, duration: 0.6 }}
-            className="flex justify-center items-center mr-7"
+          <motion.p
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.2, ease: 'easeOut' }}
+            className="mx-auto mt-8 max-w-2xl text-balance text-xl leading-[1.5] text-[#94A3B8]"
           >
-            <motion.div
-              animate={{ y: [0, -10, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-              className="relative flex items-center justify-center overflow-visible"
+            I build the system behind your growth: Meta ads that bring in leads, funnels and a GoHighLevel CRM that capture them, and AI follow-up that responds in seconds—so no lead goes cold.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.3, ease: 'easeOut' }}
+            className="mt-14 flex flex-col items-stretch justify-center gap-4 sm:flex-row sm:items-center"
+          >
+            <motion.a
+              href="#contact"
+              whileHover={{ y: -2, backgroundColor: '#06B6D4' }}
+              whileTap={{ scale: 0.98 }}
+              className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#22D3EE] px-7 py-3 text-base font-semibold text-[#04111A] shadow-[0_8px_30px_rgba(34,211,238,0.25)] transition-colors"
             >
-              {/* GLOW (AUTO CHANGES IN DARK MODE) */}
-              <div
-                className="
-                  hidden md:block absolute w-[450px] h-[450px] rounded-full 
-                  bg-blue-200/40 dark:bg-blue-900/20 
-                  blur-[90px] -z-10 transition-colors
-                "
-              />
+              Book a Free Strategy Call
+              <ArrowRight size={18} aria-hidden="true" />
+            </motion.a>
 
-              {/* OUTER RING (NOW CHANGES COLOR IN DARK MODE) */}
-              <div
-                className="
-                  relative rounded-full p-4 bg-gradient-to-br
-                  from-white via-[#e7f1ff] to-white 
-                  dark:from-[#1f2937] dark:via-[#111827] dark:to-[#1f2937]
-                  shadow-[0_10px_40px_rgba(0,0,0,0.12)]
-                  w-[420px] h-[420px] overflow-hidden 
-                  flex items-center justify-center transition-colors
-                "
-              >
-                {/* INNER ROUND AQUA BACKGROUND */}
-                <div
-                  className="
-                    w-full h-full rounded-full 
-                    bg-[#a7fff3] dark:bg-[#0e4a43]
-                    overflow-hidden flex items-center justify-center transition-colors
-                  "
-                >
-                  <img
-                    src="/mine-2.png"
-                    alt="Kenil Mangukiya"
-                    className="w-full h-full object-cover object-center scale-[1.12] translate-y-[10px]"
-                  />
-                </div>
-              </div>
-            </motion.div>
+            <motion.a
+              href="#projects"
+              whileHover={{ y: -2, borderColor: '#22D3EE', color: '#22D3EE' }}
+              whileTap={{ scale: 0.98 }}
+              className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full border border-[#1F2937] bg-[#0A0E1A]/70 px-7 py-3 text-base font-medium text-[#F1F5F9] transition-colors"
+            >
+              Explore Selected Work
+              <ArrowDown size={17} aria-hidden="true" />
+            </motion.a>
           </motion.div>
-
         </div>
       </div>
     </section>
